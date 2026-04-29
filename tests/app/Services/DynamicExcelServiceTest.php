@@ -47,7 +47,7 @@ class DynamicExcelServiceTest extends TestCase
         $service = new DynamicExcelService();
 
         $columnGroups = [
-            'DEFAULT' => [
+            'RED' => [
                 ['column_key' => 'NAME', 'column_label_en' => 'Name', 'data_field' => 'name', 'color_hex' => '#FFFFFF'],
             ],
         ];
@@ -66,8 +66,8 @@ class DynamicExcelServiceTest extends TestCase
 
         $sheet = $spreadsheet->getActiveSheet();
 
-        $this->assertEquals('John Doe', $sheet->getCellByColumnAndRow(1, 7)->getValue());
-        $this->assertEquals('Jane Smith', $sheet->getCellByColumnAndRow(1, 8)->getValue());
+        $this->assertEquals('John Doe', $sheet->getCellByColumnAndRow(2, 7)->getValue());
+        $this->assertEquals('Jane Smith', $sheet->getCellByColumnAndRow(2, 8)->getValue());
     }
 
     public function testGenerateWithDynamicColumnsInsertsColumns()
