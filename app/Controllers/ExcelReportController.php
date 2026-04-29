@@ -71,12 +71,10 @@ class ExcelReportController extends BaseController
         $writer = new Xlsx($spreadsheet);
         $filename = 'expenses_' . date('Ymd_His') . '.xlsx';
 
-        header('Content-Type: application/vnd.openxmlformats-officedocument.spreadsheetml.sheet');
-        header("Content-Disposition: attachment; filename=\"$filename\"");
-        header('Cache-Control: max-age=0');
-
-        $writer->save('php://output');
-        exit;
+        return $this->response
+            ->setContentType('application/vnd.openxmlformats-officedocument.spreadsheetml.sheet')
+            ->setHeader('Content-Disposition', "attachment; filename=\"$filename\"")
+            ->setBody($writer->saveToString());
     }
 
     public function index()
