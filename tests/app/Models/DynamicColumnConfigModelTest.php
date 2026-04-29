@@ -1,6 +1,6 @@
 <?php
 
-namespace App\Test\Models;
+namespace Tests\App\Models;
 
 use App\Models\DynamicColumnConfigModel;
 use CodeIgniter\Test\CIUnitTestCase;

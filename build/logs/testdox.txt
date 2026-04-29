@@ -1,0 +1,26 @@
+Dynamic Column Config Model (Tests\App\Models\DynamicColumnConfigModel)
+ [x] Get active columns grouped returns empty when no data
+ [x] Get active columns grouped filters by config key
+ [x] Get active columns grouped excludes inactive columns
+ [x] Get active columns grouped respects enabled keys
+ [x] Get active columns grouped sorts by sort order
+
+Dynamic Excel Service (App\Test\Services\DynamicExcelService)
+ [x] Service can be instantiated
+ [x] Generate returns spreadsheet
+ [x] Generate with empty data returns spreadsheet
+ [x] Generate with data populates rows
+ [x] Generate with dynamic columns inserts columns
+ [x] Replace header vars replaces variables
+
+Example Database
+ [x] Model find all
+ [x] Soft delete leaves row
+
+Example Session
+ [x] Session simple
+
+Health
+ [x] Is defined app path
+ [x] Base url has been set
+

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+  <testsuite name="/Users/wahyukurnia/www/ci-exportExcelTemplate/phpunit.xml.dist" tests="16" assertions="22" errors="0" failures="0" skipped="0" time="0.094410">
+    <testsuite name="App" tests="16" assertions="22" errors="0" failures="0" skipped="0" time="0.094410">
+      <testsuite name="Tests\App\Models\DynamicColumnConfigModelTest" file="/Users/wahyukurnia/www/ci-exportExcelTemplate/tests/app/Models/DynamicColumnConfigModelTest.php" tests="5" assertions="9" errors="0" failures="0" skipped="0" time="0.038325">
+        <testcase name="testGetActiveColumnsGroupedReturnsEmptyWhenNoData" file="/Users/wahyukurnia/www/ci-exportExcelTemplate/tests/app/Models/DynamicColumnConfigModelTest.php" line="21" class="Tests\App\Models\DynamicColumnConfigModelTest" classname="Tests.App.Models.DynamicColumnConfigModelTest" assertions="2" time="0.025911"/>
+        <testcase name="testGetActiveColumnsGroupedFiltersByConfigKey" file="/Users/wahyukurnia/www/ci-exportExcelTemplate/tests/app/Models/DynamicColumnConfigModelTest.php" line="31" class="Tests\App\Models\DynamicColumnConfigModelTest" classname="Tests.App.Models.DynamicColumnConfigModelTest" assertions="2" time="0.003757"/>
+        <testcase name="testGetActiveColumnsGroupedExcludesInactiveColumns" file="/Users/wahyukurnia/www/ci-exportExcelTemplate/tests/app/Models/DynamicColumnConfigModelTest.php" line="50" class="Tests\App\Models\DynamicColumnConfigModelTest" classname="Tests.App.Models.DynamicColumnConfigModelTest" assertions="1" time="0.002625"/>
+        <testcase name="testGetActiveColumnsGroupedRespectsEnabledKeys" file="/Users/wahyukurnia/www/ci-exportExcelTemplate/tests/app/Models/DynamicColumnConfigModelTest.php" line="68" class="Tests\App\Models\DynamicColumnConfigModelTest" classname="Tests.App.Models.DynamicColumnConfigModelTest" assertions="2" time="0.003149"/>
+        <testcase name="testGetActiveColumnsGroupedSortsBySortOrder" file="/Users/wahyukurnia/www/ci-exportExcelTemplate/tests/app/Models/DynamicColumnConfigModelTest.php" line="96" class="Tests\App\Models\DynamicColumnConfigModelTest" classname="Tests.App.Models.DynamicColumnConfigModelTest" assertions="2" time="0.002882"/>
+      </testsuite>
+      <testsuite name="App\Test\Services\DynamicExcelServiceTest" file="/Users/wahyukurnia/www/ci-exportExcelTemplate/tests/app/Services/DynamicExcelServiceTest.php" tests="6" assertions="7" errors="0" failures="0" skipped="0" time="0.042531">
+        <testcase name="testServiceCanBeInstantiated" file="/Users/wahyukurnia/www/ci-exportExcelTemplate/tests/app/Services/DynamicExcelServiceTest.php" line="10" class="App\Test\Services\DynamicExcelServiceTest" classname="App.Test.Services.DynamicExcelServiceTest" assertions="1" time="0.000931"/>
+        <testcase name="testGenerateReturnsSpreadsheet" file="/Users/wahyukurnia/www/ci-exportExcelTemplate/tests/app/Services/DynamicExcelServiceTest.php" line="17" class="App\Test\Services\DynamicExcelServiceTest" classname="App.Test.Services.DynamicExcelServiceTest" assertions="1" time="0.028305"/>
+        <testcase name="testGenerateWithEmptyDataReturnsSpreadsheet" file="/Users/wahyukurnia/www/ci-exportExcelTemplate/tests/app/Services/DynamicExcelServiceTest.php" line="31" class="App\Test\Services\DynamicExcelServiceTest" classname="App.Test.Services.DynamicExcelServiceTest" assertions="1" time="0.003204"/>
+        <testcase name="testGenerateWithDataPopulatesRows" file="/Users/wahyukurnia/www/ci-exportExcelTemplate/tests/app/Services/DynamicExcelServiceTest.php" line="45" class="App\Test\Services\DynamicExcelServiceTest" classname="App.Test.Services.DynamicExcelServiceTest" assertions="2" time="0.005067"/>
+        <testcase name="testGenerateWithDynamicColumnsInsertsColumns" file="/Users/wahyukurnia/www/ci-exportExcelTemplate/tests/app/Services/DynamicExcelServiceTest.php" line="73" class="App\Test\Services\DynamicExcelServiceTest" classname="App.Test.Services.DynamicExcelServiceTest" assertions="1" time="0.002787"/>
+        <testcase name="testReplaceHeaderVarsReplacesVariables" file="/Users/wahyukurnia/www/ci-exportExcelTemplate/tests/app/Services/DynamicExcelServiceTest.php" line="101" class="App\Test\Services\DynamicExcelServiceTest" classname="App.Test.Services.DynamicExcelServiceTest" assertions="1" time="0.002237"/>
+      </testsuite>
+      <testsuite name="ExampleDatabaseTest" file="/Users/wahyukurnia/www/ci-exportExcelTemplate/tests/database/ExampleDatabaseTest.php" tests="2" assertions="3" errors="0" failures="0" skipped="0" time="0.006402">
+        <testcase name="testModelFindAll" file="/Users/wahyukurnia/www/ci-exportExcelTemplate/tests/database/ExampleDatabaseTest.php" line="17" class="ExampleDatabaseTest" classname="ExampleDatabaseTest" assertions="1" time="0.003382"/>
+        <testcase name="testSoftDeleteLeavesRow" file="/Users/wahyukurnia/www/ci-exportExcelTemplate/tests/database/ExampleDatabaseTest.php" line="28" class="ExampleDatabaseTest" classname="ExampleDatabaseTest" assertions="2" time="0.003020"/>
+      </testsuite>
+      <testsuite name="ExampleSessionTest" file="/Users/wahyukurnia/www/ci-exportExcelTemplate/tests/session/ExampleSessionTest.php" tests="1" assertions="1" errors="0" failures="0" skipped="0" time="0.000956">
+        <testcase name="testSessionSimple" file="/Users/wahyukurnia/www/ci-exportExcelTemplate/tests/session/ExampleSessionTest.php" line="10" class="ExampleSessionTest" classname="ExampleSessionTest" assertions="1" time="0.000956"/>
+      </testsuite>
+      <testsuite name="HealthTest" file="/Users/wahyukurnia/www/ci-exportExcelTemplate/tests/unit/HealthTest.php" tests="2" assertions="2" errors="0" failures="0" skipped="0" time="0.006197">
+        <testcase name="testIsDefinedAppPath" file="/Users/wahyukurnia/www/ci-exportExcelTemplate/tests/unit/HealthTest.php" line="12" class="HealthTest" classname="HealthTest" assertions="1" time="0.000781"/>
+        <testcase name="testBaseUrlHasBeenSet" file="/Users/wahyukurnia/www/ci-exportExcelTemplate/tests/unit/HealthTest.php" line="17" class="HealthTest" classname="HealthTest" assertions="1" time="0.005416"/>
+      </testsuite>
+    </testsuite>
+  </testsuite>
+</testsuites>

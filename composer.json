@@ -14,7 +14,7 @@
         "ext-intl": "*",
         "ext-mbstring": "*",
         "laminas/laminas-escaper": "^2.18",
-        "phpoffice/phpspreadsheet": "^5.7",
+        "phpoffice/phpspreadsheet": "^1.29",
         "psr/log": "^3.0"
     },
     "require-dev": {
